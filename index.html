@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZeroWaiting 개인정보처리방침</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f8f8f8;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 48px 32px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      color: #7B2FBE;
+      margin-bottom: 8px;
+    }
+    .effective-date {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-top: 36px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #f0e6ff;
+    }
+    p {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+    ul li {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 6px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    th {
+      background: #f3e8ff;
+      color: #7B2FBE;
+      font-weight: 700;
+      padding: 10px 14px;
+      text-align: left;
+      border: 1px solid #e0c8ff;
+    }
+    td {
+      padding: 10px 14px;
+      border: 1px solid #e8e8e8;
+      color: #444;
+    }
+    tr:nth-child(even) td {
+      background: #fafafa;
+    }
+    .highlight {
+      background: #f3e8ff;
+      border-left: 4px solid #7B2FBE;
+      padding: 12px 16px;
+      border-radius: 4px;
+      margin: 12px 0;
+      font-size: 14px;
+      color: #444;
+    }
+    .contact-box {
+      background: #f8f8f8;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-top: 12px;
+    }
+    .contact-box p {
+      margin-bottom: 4px;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid #f0f0f0;
+      font-size: 12px;
+      color: #aaa;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>ZeroWaiting 개인정보처리방침</h1>
+    <p class="effective-date">시행일: 2026년 6월 4일</p>
+
+    <h2>제1조 (개인정보의 수집 및 이용 목적)</h2>
+    <p>ZeroWaiting(이하 "서비스")은 다음의 목적을 위해 개인정보를 수집 및 이용합니다.</p>
+    <ul>
+      <li>회원가입 및 본인 확인</li>
+      <li>예약 및 결제 서비스 제공</li>
+      <li>서비스 이용 내역 관리</li>
+      <li>푸시 알림 발송</li>
+      <li>고객 문의 응대</li>
+    </ul>
+
+    <h2>제2조 (수집하는 개인정보 항목)</h2>
+    <p><strong>필수 항목</strong></p>
+    <ul>
+      <li>이름, 이메일 주소, 전화번호</li>
+      <li>소셜 로그인 정보 (카카오, 네이버 계정 정보)</li>
+      <li>예약 및 결제 내역</li>
+    </ul>
+    <p><strong>선택 항목</strong></p>
+    <ul>
+      <li>위치 정보 (주변 매장 검색 시)</li>
+      <li>기기 알림 수신 동의 정보</li>
+    </ul>
+    <p><strong>자동 수집 항목</strong></p>
+    <ul>
+      <li>기기 식별자 (FCM 토큰), 접속 로그, 서비스 이용 기록</li>
+    </ul>
+
+    <h2>제3조 (위치정보의 수집 및 이용)</h2>
+    <p>서비스는 주변 매장 검색 기능 제공을 위해 사용자의 위치 정보를 수집할 수 있습니다.</p>
+    <ul>
+      <li>수집 항목: GPS 기반 현재 위치 (위도, 경도)</li>
+      <li>수집 시점: 사용자가 위치 기반 서비스 이용 시</li>
+      <li>이용 목적: 주변 매장 탐색, 거리 계산</li>
+      <li>보유 기간: 서비스 이용 종료 즉시 파기 (서버에 저장하지 않음)</li>
+    </ul>
+    <div class="highlight">
+      위치 정보 수집을 원하지 않을 경우 기기 설정에서 위치 권한을 거부할 수 있으며, 이 경우 위치 기반 서비스 이용이 제한될 수 있습니다.
+    </div>
+
+    <h2>제4조 (알림 정보의 수집 및 이용)</h2>
+    <p>서비스는 예약 현황 및 서비스 관련 정보 전달을 위해 푸시 알림을 발송합니다.</p>
+    <ul>
+      <li>수집 항목: FCM(Firebase Cloud Messaging) 기기 토큰</li>
+      <li>알림 유형: 예약 확인, 예약 취소, 입장 안내, 서비스 공지</li>
+    </ul>
+    <div class="highlight">
+      알림 수신을 원하지 않을 경우 기기 설정에서 알림 권한을 거부할 수 있습니다.
+    </div>
+
+    <h2>제5조 (개인정보의 보유 및 이용 기간)</h2>
+    <p>회원 탈퇴 시 즉시 파기합니다. 단, 관계 법령에 따라 보존이 필요한 경우 해당 기간 동안 보관합니다.</p>
+    <table>
+      <thead>
+        <tr><th>항목</th><th>보존 기간</th><th>근거 법령</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>계약 및 결제 기록</td><td>5년</td><td>전자상거래법</td></tr>
+        <tr><td>접속 로그</td><td>3개월</td><td>통신비밀보호법</td></tr>
+      </tbody>
+    </table>
+
+    <h2>제6조 (개인정보의 제3자 제공)</h2>
+    <p>서비스는 원칙적으로 사용자의 개인정보를 외부에 제공하지 않습니다. 단, 결제 처리를 위해 PG사에 최소한의 정보가 제공될 수 있습니다.</p>
+
+    <h2>제7조 (개인정보 처리의 위탁)</h2>
+    <table>
+      <thead>
+        <tr><th>수탁업체</th><th>위탁 업무</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Firebase (Google)</td><td>푸시 알림 발송</td></tr>
+        <tr><td>카카오</td><td>소셜 로그인</td></tr>
+        <tr><td>네이버</td><td>소셜 로그인</td></tr>
+      </tbody>
+    </table>
+
+    <h2>제8조 (정보주체의 권리)</h2>
+    <p>사용자는 언제든지 다음의 권리를 행사할 수 있습니다.</p>
+    <ul>
+      <li>개인정보 열람 요청</li>
+      <li>개인정보 수정 및 삭제 요청</li>
+      <li>개인정보 처리 정지 요청</li>
+      <li>회원 탈퇴</li>
+    </ul>
+
+    <h2>제9조 (개인정보 보호책임자)</h2>
+    <div class="contact-box">
+      <p><strong>책임자:</strong> 권구태</p>
+      <p><strong>이메일:</strong> rnjs400703@gmail.com</p>
+    </div>
+
+    <h2>제10조 (개인정보처리방침 변경)</h2>
+    <p>본 방침은 시행일로부터 적용되며, 변경 시 앱 내 공지사항을 통해 사전 고지합니다.</p>
+
+    <footer>
+      © 2026 ZeroWaiting. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
